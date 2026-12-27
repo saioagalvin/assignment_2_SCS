@@ -1,7 +1,7 @@
 # Forensic Modelling of Blood Alcohol Evidence
 
 Statistical investigation of methods for modelling blood alcohol evidence for Police Scotland. This repository is our work for a consultancy-style group project as part of the Statistical Case Studies course at the University of Edinburgh. 
-This was the second project we completed as a group, contributing 40% to our grade in a 20 Credit, Honours-level, full-year course.
+This was the second project we completed as a group, contributing 40% to our grade in a 20 Credit, Honours-level, full-year course. See `Assignment2.Rmd` for our final report in R Markdown.
 
 ## Project Scope
 
